@@ -1,14 +1,6 @@
-torch
-torchvision
-numpy
-seaborn
-opencv-python
-pandas
-requests
-tqdm
-pyyaml
-matplotlib
-onnx
-onnxruntime
-protobuf
-scipy
+numpy>=1.22
+opencv-python>=4.6
+onnxruntime>=1.15
+# Raspberry Pi only (install on the Pi):
+# picamera2
+# luma.led_matrix
